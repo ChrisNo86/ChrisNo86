@@ -16,7 +16,7 @@
 
 <img src="assets/profile.png" width="320" align="right" alt="Christian Noack at his desk in front of the CN Security & Systems logo"/>
 
-I'm Christian, and I run **CN Security & Systems** in Detmold, Germany.
+I'm Christian, and I run **CN Security & Systems** in Rinteln, Germany.
 
 I'm a trained **IT specialist for systems integration** and **electrician**, and I build for the web. That combination is what I offer: I get IT, networks and smart homes running for private customers and small businesses, and I design websites by hand, with security built in from the first line.
 
