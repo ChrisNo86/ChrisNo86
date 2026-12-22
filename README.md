@@ -47,27 +47,27 @@ I'm a trained **IT specialist for systems integration** and **electrician**, and
 
 <table>
   <tr>
-    <td align="center" width="120"><a href="https://christian-noack.com"><img src="https://christian-noack.com/logo-96.png" height="72" alt="CN Security &amp; Systems logo"/></a></td>
+    <td align="center" width="120"><a href="https://christian-noack.com"><img src="https://christian-noack.com/assets/logo.png" height="72" alt="CN Security &amp; Systems logo"/></a></td>
     <td><b><a href="https://christian-noack.com">CN Security &amp; Systems</a></b><br/>My company: IT help, smart home, IT installation, web design and security advice.</td>
   </tr>
   <tr>
-    <td align="center"><a href="https://service.christian-noack.com"><img src="assets/brands/hausmeister.png" height="72" alt="Digitaler Hausmeister logo"/></a></td>
+    <td align="center"><a href="https://service.christian-noack.com"><img src="https://christian-noack.com/assets/hausmeister.png" height="72" alt="Digitaler Hausmeister logo"/></a></td>
     <td><b><a href="https://service.christian-noack.com">Digitaler Hausmeister</a></b><br/>IT help as a subscription: remote support for seniors, families and small businesses.</td>
   </tr>
   <tr>
-    <td align="center"><a href="https://pulse.christian-noack.com"><img src="https://pulse.christian-noack.com/assets/img/apple-touch-icon.png" height="72" alt="CN Pulse logo"/></a></td>
+    <td align="center"><a href="https://pulse.christian-noack.com"><img src="https://christian-noack.com/assets/pulse-icon-transparent.png" height="72" alt="CN Pulse logo"/></a></td>
     <td><b><a href="https://pulse.christian-noack.com">CN Pulse</a></b><br/>Website monitoring as a subscription for freelancers and small businesses.</td>
   </tr>
   <tr>
-    <td align="center"><a href="https://safekids.christian-noack.com"><img src="https://safekids.christian-noack.com/img/safekids-logo-192.png" height="72" alt="SafeKids logo"/></a></td>
+    <td align="center"><a href="https://safekids.christian-noack.com"><img src="https://christian-noack.com/assets/safekids_logo.png" height="72" alt="SafeKids logo"/></a></td>
     <td><b><a href="https://safekids.christian-noack.com">SafeKids</a></b><br/>Protecting children and teens from cyberbullying, cybergrooming and online crime.</td>
   </tr>
   <tr>
-    <td align="center"><a href="https://canvas.christian-noack.com"><img src="https://canvas.christian-noack.com/img/logo.webp" height="72" alt="CN Canvas logo"/></a></td>
+    <td align="center"><a href="https://canvas.christian-noack.com"><img src="https://christian-noack.com/assets/canvas.png" height="72" alt="CN Canvas logo"/></a></td>
     <td><b><a href="https://canvas.christian-noack.com">CN Canvas</a></b><br/>Design shop for handmade website designs, including installation and setup.</td>
   </tr>
   <tr>
-    <td align="center"><a href="https://leak.christian-noack.com"><img src="assets/brands/breach-check.png" height="72" alt="CN Breach Check logo"/></a></td>
+    <td align="center"><a href="https://leak.christian-noack.com"><img src="https://christian-noack.com/assets/breach-check.webp" height="72" alt="CN Breach Check logo"/></a></td>
     <td><b><a href="https://leak.christian-noack.com">CN Breach Check</a></b><br/>Free check whether your email address appears in a known data breach.</td>
   </tr>
 </table>
