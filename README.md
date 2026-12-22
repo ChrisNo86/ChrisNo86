@@ -51,7 +51,7 @@ I'm a trained **IT specialist for systems integration** and **electrician**, and
     <td><b><a href="https://christian-noack.com">CN Security &amp; Systems</a></b><br/>My company: IT help, smart home, IT installation, web design and security advice.</td>
   </tr>
   <tr>
-    <td align="center"><a href="https://service.christian-noack.com"><img src="https://service.christian-noack.com/img/logo-full.svg" height="72" alt="Digitaler Hausmeister logo"/></a></td>
+    <td align="center"><a href="https://service.christian-noack.com"><img src="assets/brands/hausmeister.png" height="72" alt="Digitaler Hausmeister logo"/></a></td>
     <td><b><a href="https://service.christian-noack.com">Digitaler Hausmeister</a></b><br/>IT help as a subscription: remote support for seniors, families and small businesses.</td>
   </tr>
   <tr>
@@ -67,7 +67,7 @@ I'm a trained **IT specialist for systems integration** and **electrician**, and
     <td><b><a href="https://canvas.christian-noack.com">CN Canvas</a></b><br/>Design shop for handmade website designs, including installation and setup.</td>
   </tr>
   <tr>
-    <td align="center"><a href="https://leak.christian-noack.com"><img src="https://leak.christian-noack.com/img/logo-96.webp" height="72" alt="CN Breach Check logo"/></a></td>
+    <td align="center"><a href="https://leak.christian-noack.com"><img src="assets/brands/breach-check.png" height="72" alt="CN Breach Check logo"/></a></td>
     <td><b><a href="https://leak.christian-noack.com">CN Breach Check</a></b><br/>Free check whether your email address appears in a known data breach.</td>
   </tr>
 </table>
